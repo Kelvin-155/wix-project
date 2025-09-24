@@ -307,5 +307,8 @@ background-color: rgba(0, 0, 0, 0.5);
     background-blend-mode: darken;
     background-color: rgba(0, 0, 0, 0.5);
 }
+nav{
+    display: none;
+}
 }
 
